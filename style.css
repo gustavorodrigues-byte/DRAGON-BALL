@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+body {
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("imagens/super-dragon-ball-tjzh686dvgf5y5x7.jpg")
+
+}
+
+ 
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 20px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #000;
+}
+ 
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(245, 167, 0);
+    text-decoration: none;
+}
+ 
+.navbar {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+ 
+.navbar li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+ 
+.navbar li a:hover {
+    color: gold;
+}
+ 
+.h-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+ 
+.h-right a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+ 
+.h-right a:hover {
+    color: gold;
+}
+ 
+#menu-icon {
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+}
+ 
+section{
+    padding: 70px 8% 60px;
+}
+ 
+.home{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-image: url();
+    background-size: cover;
+    background-position: bottom center;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+ 
+.home-text h2{
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    color: var(--cor-principal);
+}
+ 
+.home-text p{
+    font-size: var(--texto-font);
+    font-weight: 500;
+    line-height: 30px;
+    color: var(--cor-texto);
+    margin-bottom: 30px;
+}
+ 
+.personagens {
+    display: flex;              /* deixa horizontal */
+    justify-content: center;    /* centraliza na tela */
+    align-items: center;        /* alinha verticalmente */
+    gap: 30px;                  /* espaço entre imagens */
+    padding: 100px 0;
+}
+ 
+.personagen-content{
+    display: flex;              /* deixa horizontal */
+    justify-content: center;    /* centraliza na tela */
+    align-items: center;        /* alinha verticalmente */
+    gap: 30px;                  /* espaço entre imagens */
+    padding: 100px 0;
+}
+ 
+.card {
+    text-align: center;
+}
+ 
+.card img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px; /* bordas arredondadas */
+}
+ 
+.card p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.row-img img {
+    width: 200px;   /* diminui a largura */
+    height: auto;   /* mantém proporção */
+}
+
+.personagens-content {
+    display: flex;
+    justify-content: center;   /* Centraliza na horizontal */
+    align-items: center;
+    gap: 20px;                 /* Espaço entre os cards */
+    flex-wrap: nowrap;         /* Impede quebrar linha */
+}
+
+.card {
+    width: 200px;
+}
+
+.row-img img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+body {
+    margin: 0;
+    background-color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.video-container {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding-bottom: 56.25%; /* Proporção 16:9 */
+    height: 0;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+ 
